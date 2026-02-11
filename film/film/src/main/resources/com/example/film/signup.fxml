@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.film.HelloController"
+           style="-fx-background-color: linear-gradient(to bottom right, #0F172A, #1E293B);">
+    <VBox alignment="CENTER" spacing="20.0" maxWidth="500"
+          style="-fx-background-color: rgba(255,255,255,0.05); -fx-background-radius: 30; -fx-padding: 40; -fx-border-color: rgba(255,255,255,0.1); -fx-border-radius: 30;">
+        <Label text="Create Account" style="-fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 32;"/>
+        <GridPane hgap="10" vgap="15">
+            <TextField fx:id="nameField" promptText="First Name" GridPane.columnIndex="0" GridPane.rowIndex="0" style="-fx-background-color: rgba(255,255,255,0.1); -fx-text-fill: white; -fx-background-radius: 10; -fx-padding: 12;"/>
+            <TextField fx:id="lastNameField" promptText="Last Name" GridPane.columnIndex="1" GridPane.rowIndex="0" style="-fx-background-color: rgba(255,255,255,0.1); -fx-text-fill: white; -fx-background-radius: 10; -fx-padding: 12;"/>
+        </GridPane>
+        <TextField fx:id="emailField" promptText="Email" style="-fx-background-color: rgba(255,255,255,0.1); -fx-text-fill: white; -fx-background-radius: 10; -fx-padding: 12;"/>
+        <PasswordField fx:id="passwordField" promptText="Password" style="-fx-background-color: rgba(255,255,255,0.1); -fx-text-fill: white; -fx-background-radius: 10; -fx-padding: 12;"/>
+        <PasswordField fx:id="repeatPasswordField" promptText="Confirm" style="-fx-background-color: rgba(255,255,255,0.1); -fx-text-fill: white; -fx-background-radius: 10; -fx-padding: 12;"/>
+        <Label fx:id="statusLabel" wrapText="true" />
+        <Button text="REGISTER" onAction="#onSignUpSubmit" maxWidth="Infinity" style="-fx-background-color: #6366F1; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 10; -fx-padding: 15;"/>
+        <Hyperlink text="Already have an account? Sign In" onAction="#switchToLogin" style="-fx-text-fill: #94A3B8;"/>
+    </VBox>
+</StackPane>

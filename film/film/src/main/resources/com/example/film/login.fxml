@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.film.HelloController"
+           style="-fx-background-color: linear-gradient(to bottom right, #0F172A, #1E293B);">
+    <VBox alignment="CENTER" spacing="25.0" maxWidth="450"
+          style="-fx-background-color: rgba(255,255,255,0.05); -fx-background-radius: 30; -fx-padding: 50; -fx-border-color: rgba(255,255,255,0.1); -fx-border-radius: 30;">
+        <Label text="Welcome Back" style="-fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 34;"/>
+        <VBox spacing="15">
+            <TextField fx:id="loginEmail" promptText="Email" style="-fx-background-color: rgba(255,255,255,0.1); -fx-text-fill: white; -fx-background-radius: 10; -fx-padding: 15;"/>
+            <PasswordField fx:id="loginPassword" promptText="Password" style="-fx-background-color: rgba(255,255,255,0.1); -fx-text-fill: white; -fx-background-radius: 10; -fx-padding: 15;"/>
+        </VBox>
+        <Label fx:id="statusLabel" wrapText="true" />
+        <Button text="LOGIN" onAction="#onSignInSubmit" maxWidth="Infinity" style="-fx-background-color: #6366F1; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 10; -fx-padding: 15;"/>
+        <Button text="ADMIN PANEL" onAction="#onAdminLogin" maxWidth="Infinity" style="-fx-background-color: transparent; -fx-text-fill: #94A3B8; -fx-border-color: #94A3B8; -fx-border-radius: 10;"/>
+        <Hyperlink text="New here? Create Account" onAction="#switchToSignup" style="-fx-text-fill: #6366F1;"/>
+    </VBox>
+</StackPane>

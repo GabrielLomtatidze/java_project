@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="0" xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.film.HelloController"
+      style="-fx-background-color: #0F172A;">
+
+    <HBox alignment="CENTER_LEFT" spacing="30" style="-fx-padding: 20 50; -fx-background-color: #1E293B; -fx-border-color: rgba(255,255,255,0.1); -fx-border-width: 0 0 1 0;">
+        <Label text="ADMIN CONTROL" style="-fx-text-fill: #6366F1; -fx-font-weight: bold; -fx-font-size: 22;"/>
+        <Region HBox.hgrow="ALWAYS" />
+        <Button text="Exit Dashboard" onAction="#switchToMainMenu"
+                style="-fx-background-color: #334155; -fx-text-fill: white; -fx-background-radius: 8; -fx-padding: 8 20; -fx-cursor: hand;"/>
+    </HBox>
+
+    <HBox spacing="40" VBox.vgrow="ALWAYS" style="-fx-padding: 40;">
+        <VBox spacing="20" prefWidth="450" style="-fx-background-color: rgba(255,255,255,0.03); -fx-background-radius: 25; -fx-padding: 35; -fx-border-color: rgba(255,255,255,0.1); -fx-border-radius: 25;">
+            <Label text="Upload Masterpiece" style="-fx-font-size: 24; -fx-font-weight: bold; -fx-text-fill: white;"/>
+
+            <TextField fx:id="filmTitle" promptText="Movie Title"
+                       style="-fx-background-color: #0F172A; -fx-text-fill: white; -fx-padding: 12; -fx-background-radius: 10; -fx-border-color: rgba(255,255,255,0.1); -fx-border-radius: 10;"/>
+
+            <HBox spacing="10">
+                <TextField fx:id="filmGenre" promptText="Genre" HBox.hgrow="ALWAYS"
+                           style="-fx-background-color: #0F172A; -fx-text-fill: white; -fx-padding: 12; -fx-background-radius: 10; -fx-border-color: rgba(255,255,255,0.1); -fx-border-radius: 10;"/>
+                <TextField fx:id="filmRating" promptText="Rating" prefWidth="100"
+                           style="-fx-background-color: #0F172A; -fx-text-fill: white; -fx-padding: 12; -fx-background-radius: 10; -fx-border-color: rgba(255,255,255,0.1); -fx-border-radius: 10;"/>
+            </HBox>
+
+            <TextField fx:id="filmInfo" promptText="Director / Studio"
+                       style="-fx-background-color: #0F172A; -fx-text-fill: white; -fx-padding: 12; -fx-background-radius: 10; -fx-border-color: rgba(255,255,255,0.1); -fx-border-radius: 10;"/>
+
+            <TextArea fx:id="filmDescription" promptText="Write the movie story here..." prefHeight="120" wrapText="true"
+                      style="-fx-control-inner-background: #0F172A; -fx-text-fill: white; -fx-background-radius: 10;"/>
+
+            <Button text="PUBLISH MOVIE" onAction="#onAddFilm" maxWidth="Infinity"
+                    style="-fx-background-color: #6366F1; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 15; -fx-background-radius: 12; -fx-cursor: hand;"/>
+
+            <Label fx:id="statusLabel" alignment="CENTER" maxWidth="Infinity" />
+        </VBox>
+
+        <VBox spacing="20" HBox.hgrow="ALWAYS">
+            <Label text="Live Movie Database" style="-fx-text-fill: #94A3B8; -fx-font-size: 18; -fx-font-weight: bold;"/>
+
+            <ListView fx:id="filmListView" VBox.vgrow="ALWAYS"
+                      style="-fx-background-color: transparent;
+                             -fx-control-inner-background: transparent;
+                             -fx-border-color: rgba(255,255,255,0.1);
+                             -fx-border-radius: 20;"/>
+
+            <Button text="Remove Selected Film" onAction="#onDeleteFilm" maxWidth="Infinity"
+                    style="-fx-background-color: transparent; -fx-text-fill: #EF4444; -fx-border-color: #EF4444; -fx-border-radius: 10; -fx-padding: 12; -fx-cursor: hand;"/>
+        </VBox>
+    </HBox>
+</VBox>
